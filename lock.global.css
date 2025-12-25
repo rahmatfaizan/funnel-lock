@@ -1,0 +1,305 @@
+
+#hl_settings_wrapper {
+    .checkbox-wrapper-35 .switch {
+        display: none;
+    }
+
+    .checkbox-wrapper-35 .switch + label {
+        -webkit-box-align: center;
+        -webkit-align-items: center;
+        -ms-flex-align: center;
+        align-items: center;
+        color: #78768d;
+        cursor: pointer;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        line-height: 15px;
+        position: relative;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+
+    .checkbox-wrapper-35 .switch + label::before,
+    .checkbox-wrapper-35 .switch + label::after {
+        content: '';
+        display: block;
+    }
+
+    .checkbox-wrapper-35 .switch + label::before {
+        background-color: #ededed;
+        border-radius: 500px;
+        height: 22px;
+        margin-right: 8px;
+        -webkit-transition: background-color 0.125s ease-out;
+        transition: background-color 0.125s ease-out;
+        width: 40px;
+    }
+
+    .checkbox-wrapper-35 .switch + label::after {
+        background-color: #fff;
+        border-radius: 18px;
+        box-shadow: 0 3px 1px 0 rgba(37, 34, 71, 0.05), 0 2px 2px 0 rgba(37, 34, 71, 0.1), 0 3px 3px 0 rgba(37, 34, 71, 0.05);
+        height: 18px;
+        width: 18px;
+        position: absolute;
+        left: 2px;
+        top: 2px;
+        -webkit-transition: -webkit-transform 0.125s ease-out;
+        transition: -webkit-transform 0.125s ease-out;
+        transition: transform 0.125s ease-out;
+        transition: transform 0.125s ease-out, -webkit-transform 0.125s ease-out;
+    }
+
+    .checkbox-wrapper-35 .switch:checked + label::before {
+        background-color: #155eef;
+    }
+
+    .checkbox-wrapper-35 .switch:checked + label::after {
+        -webkit-transform: translate3d(10px, 0, 0);
+        transform: translate3d(18px, 0, 0);
+    }
+
+    .checkbox-wrapper-35 .switch.loading + label svg {
+        display: block;
+    }
+
+    .checkbox-wrapper-35 .switch.loading + label:before, .checkbox-wrapper-35 .switch.loading + label:after {
+        display: none;
+    }
+
+    .checkbox-wrapper-35 svg {
+        width: 32px;
+        transform-origin: center;
+        animation: rotate4 2s linear infinite;
+        display: none;
+    }
+
+    .checkbox-wrapper-35 circle {
+        fill: none;
+        stroke: #155eef;
+        stroke-width: 4;
+        stroke-dasharray: 1, 200;
+        stroke-dashoffset: 0;
+        stroke-linecap: round;
+        animation: dash4 1.5s ease-in-out infinite;
+    }
+
+    @keyframes rotate4 {
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    @keyframes dash4 {
+        0% {
+            stroke-dasharray: 1, 200;
+            stroke-dashoffset: 0;
+        }
+
+        50% {
+            stroke-dasharray: 90, 200;
+            stroke-dashoffset: -35px;
+        }
+
+        100% {
+            stroke-dashoffset: -125px;
+        }
+    }
+
+
+    #location-setting-funnel-lock [type="checkbox"] {
+        border-radius: 4px;
+        border-color: #d0d5dd;
+        cursor: pointer;
+        transition: all 0.25s;
+        accent-color: #ededed;
+    }
+
+    #location-setting-funnel-lock [type="checkbox"]:hover {
+        border-color: #155eef;
+    }
+
+
+    /* GHL Checkbox */
+
+    .checkbox-wrapper-46 input[type="checkbox"] {
+        display: none;
+        visibility: hidden;
+    }
+
+    .checkbox-wrapper-46 .cbx {
+        margin: auto;
+        -webkit-user-select: none;
+        user-select: none;
+        cursor: pointer;
+    }
+
+    .checkbox-wrapper-46 .cbx span {
+        display: inline-block;
+        vertical-align: middle;
+        transform: translate3d(0, 0, 0);
+    }
+
+    .checkbox-wrapper-46 .cbx span:first-child {
+        position: relative;
+        width: 16px;
+        height: 16px;
+        border-radius: 3px;
+        vertical-align: middle;
+        border-style: solid;
+        border-color: #d0d5dd;
+        border-width: 1px;
+        transition: all 0.2s ease;
+    }
+
+    .checkbox-wrapper-46 .cbx_row span:first-child svg {
+        /*position: absolute;
+        top: 3px;
+        left: 2px;
+        fill: none;
+        stroke: #ffffff;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        !*stroke-dasharray: 16px;*!
+        !*stroke-dashoffset: 16px;*!
+        transition: all 0.3s ease;
+        transition-delay: 0.1s;
+        transform: translate3d(0, 0, 0);*/
+        fill: #155EEF;
+        display: none;
+    }
+
+    .checkbox-wrapper-46 .cbx:hover span:first-child {
+        border-color: #506eec;
+    }
+
+    .checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child {
+        background: #d1e0ff;
+        border-color: #155EEF;
+    }
+
+    .checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child svg {
+        /*stroke-dashoffset: 0;*/
+        display: block;
+    }
+
+    .checkbox-wrapper-46 .cbx:focus span {
+        box-shadow: 0 0 0 4px rgb(209 224 255)
+    }
+
+    /*.checkbox-wrapper-46 .cbx path {
+        scale: 0.8;
+    }*/
+
+    .cbx .check-icon_ {
+        fill: #155eef;
+        display: none;
+    }
+
+    .inp-cbx.selective + label .check-icon_ {
+        display: none;
+    }
+
+    .checkbox-wrapper-46 .line-icon_ {
+        display: none;
+        fill: #fff;
+    }
+
+    .checkbox-wrapper-46 .inp-cbx.selective + label .line-icon_ {
+        display: block;
+    }
+
+    .checkbox-wrapper-46 .inp-cbx.selective + .cbx span:first-child {
+        background: #155EEF;
+        border-color: #155EEF;
+    }
+
+    /* GHL Checkbox end's here */
+
+    #location-setting-funnel-lock .table-container {
+        overflow: hidden;
+    }
+
+    .search_bar_container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid #e0e0e6;
+        color: #667085;
+        box-shadow: 0 1px 2px #1018280d;
+        border-radius: 8px;
+        padding-inline: 14px;
+        transition: all 0.3s ease;
+        font-size: 16px;
+
+        &:hover, &:focus-within {
+            border-color: #155EEF;
+        }
+    }
+
+    .search_bar_container input {
+        border: 0;
+        caret-color: #155EEF;
+    }
+
+    .checkbox-wrapper-35 .switch + label .switch-x-text {
+        display: block;
+        margin-left: .3em;
+    }
+
+    .checkbox-wrapper-35 .switch + label .switch-x-toggletext {
+        display: block;
+        font-weight: bold;
+        height: 15px;
+        overflow: hidden;
+        position: relative;
+        width: 35px;
+    }
+
+    .checkbox-wrapper-35 .switch + label .switch-x-unchecked,
+    .checkbox-wrapper-35 .switch + label .switch-x-checked {
+        left: 0;
+        position: absolute;
+        top: 0;
+        -webkit-transition: opacity 0.125s ease-out, -webkit-transform 0.125s ease-out;
+        transition: opacity 0.125s ease-out, -webkit-transform 0.125s ease-out;
+        transition: transform 0.125s ease-out, opacity 0.125s ease-out;
+        transition: transform 0.125s ease-out, opacity 0.125s ease-out, -webkit-transform 0.125s ease-out;
+    }
+
+    .checkbox-wrapper-35 .switch + label .switch-x-unchecked {
+        opacity: 1;
+        -webkit-transform: none;
+        transform: none;
+    }
+
+    .checkbox-wrapper-35 .switch + label .switch-x-checked {
+        opacity: 0;
+        -webkit-transform: translate3d(0, 100%, 0);
+        transform: translate3d(0, 100%, 0);
+    }
+
+    .checkbox-wrapper-35 .switch + label .switch-x-hiddenlabel {
+        position: absolute;
+        visibility: hidden;
+    }
+
+    .checkbox-wrapper-35 .switch:checked + label .switch-x-unchecked {
+        opacity: 0;
+        -webkit-transform: translate3d(0, -100%, 0);
+        transform: translate3d(0, -100%, 0);
+    }
+
+    .checkbox-wrapper-35 .switch:checked + label .switch-x-checked {
+        opacity: 1;
+        -webkit-transform: none;
+        transform: none;
+    }
+}
